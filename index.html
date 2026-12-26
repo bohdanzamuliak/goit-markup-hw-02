@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,700;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
       rel="stylesheet"
     />
     <!-- modern-normalize -->
@@ -23,174 +23,202 @@
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
-    <header id="header">
-      <a href="./index.html">WebStudio</a>
-      <nav>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#portfolio">Portfolio</a></li>
+    <header class="header" id="header">
+      <a class="logo" href="./index.html"
+        ><span class="accent">Web</span>Studio</a
+      >
+      <nav class="nav">
+        <ul class="nav-list">
+          <li class="contents">
+            <a class="contents-link" href="#features">Features</a>
+          </li>
+          <li class="contents">
+            <a class="contents-link" href="#team">Team</a>
+          </li>
+          <li class="contents">
+            <a class="contents-link" href="#portfolio">Portfolio</a>
+          </li>
         </ul>
       </nav>
       <address>
-        <ul>
-          <li><a href="mailto:info@devstudio.com">info@devstudio.com</a></li>
-          <li><a href="tel:+110001111111">+11 (000) 111-11-11</a></li>
+        <ul class="connection-list">
+          <li class="connection">
+            <a class="connection-link" href="mailto:info@devstudio.com"
+              >info@devstudio.com</a
+            >
+          </li>
+          <li class="connection">
+            <a class="connection-link" href="tel:+110001111111"
+              >+11 (000) 111-11-11</a
+            >
+          </li>
         </ul>
       </address>
     </header>
     <main>
-      <section id="hero">
-        <h1>Effective Solutions for Your Business</h1>
-        <button type="button">Order Service</button>
+      <section class="hero" id="hero">
+        <h1 class="slogan">Effective Solutions for Your Business</h1>
+        <button class="button" type="button">Order Service</button>
       </section>
-      <section id="features">
+      <section class="features" id="features">
         <h2>Our Features</h2>
-        <ul>
-          <li>
-            <h3>Strategy</h3>
-            <p>
+        <ul class="features-list">
+          <li class="features-listem">
+            <h3 class="title">Strategy</h3>
+            <p class="paragraph">
               Our goal is to identify the business problem to walk away with the
               perfect and creative solution.
             </p>
           </li>
-          <li>
-            <h3>Punctuality</h3>
-            <p>
+          <li class="features-listem">
+            <h3 class="title">Punctuality</h3>
+            <p class="paragraph">
               Bring the key message to the brand's audience for the best price
               within the shortest possible time.
             </p>
           </li>
-          <li>
-            <h3>Diligence</h3>
-            <p>
+          <li class="features-listem">
+            <h3 class="title">Diligence</h3>
+            <p class="paragraph">
               Research and confirm brands with the strongest digital growth
               opportunities and minimize risk.
             </p>
           </li>
-          <li>
-            <h3>Technologies</h3>
-            <p>
+          <li class="features-listem">
+            <h3 class="title">Technologies</h3>
+            <p class="paragraph">
               Design practice focused on digital experiences. We bring forth a
               deep passion for problem-solving.
             </p>
           </li>
         </ul>
       </section>
-      <section id="team">
-        <h2>Our Team</h2>
-        <ul>
-          <li>
+      <section class="team" id="team">
+        <h2 class="team-title">Our Team</h2>
+        <ul class="team-list">
+          <li class="team-listem">
             <img
+              class="team-img"
               src="./images/team-1.png"
               alt="Mark Guerrero"
               height="260"
               width="264"
             />
-            <h3>Mark Guerrero</h3>
-            <p>Product Designer</p>
+            <h3 class="team-name">Mark Guerrero</h3>
+            <p class="team-skils">Product Designer</p>
           </li>
-          <li>
+          <li class="team-listem">
             <img
+              class="team-img"
               src="./images/team-2.png"
               alt="Tom Ford"
               height="260"
               width="264"
             />
-            <h3>Tom Ford</h3>
-            <p>Frontend Developer</p>
+            <h3 class="team-name">Tom Ford</h3>
+            <p class="team-skils">Frontend Developer</p>
           </li>
-          <li>
+          <li class="team-listem">
             <img
+              class="team-img"
               src="./images/team-3.png"
               alt="Camila Garcia"
               height="260"
               width="264"
             />
-            <h3>Camila Garcia</h3>
-            <p>Marketing</p>
+            <h3 class="team-name">Camila Garcia</h3>
+            <p class="team-skils">Marketing</p>
           </li>
-          <li>
+          <li class="team-listem">
             <img
+              class="team-img"
               src="./images/team-4.png"
               alt="Daniel Wilson"
               height="260"
               width="264"
             />
-            <h3>Daniel Wilson</h3>
-            <p>UI Designer</p>
+            <h3 class="team-name">Daniel Wilson</h3>
+            <p class="team-skils">UI Designer</p>
           </li>
         </ul>
       </section>
-      <section id="portfolio">
-        <h2>Our Portfolio</h2>
-        <ul>
-          <li>
+      <section class="portfolio" id="portfolio">
+        <h2 class="portfolio-title">Our Portfolio</h2>
+        <ul class="portfolio-list">
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/Media.png"
               alt="BankApp"
               height="300"
               width="360"
             />
-            <h3>Banking App</h3>
-            <p>App</p>
+            <h3 class="proposals">Banking App</h3>
+            <p class="description">App</p>
           </li>
-          <li>
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/portfolio.png"
               alt="Payment via terminal"
               height="300"
               width="360"
             />
-            <h3>Cashless Payment</h3>
-            <p>Marketing</p>
+            <h3 class="proposals">Cashless Payment</h3>
+            <p class="description">Marketing</p>
           </li>
-          <li>
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/portfolio-1.png"
               alt="Laptop and smartphone"
               height="300"
               width="360"
             />
-            <h3>Meditation App</h3>
-            <p>App</p>
+            <h3 class="proposals">Meditation App</h3>
+            <p class="description">App</p>
           </li>
-          <li>
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/portfolio-2.png"
               alt="Car interior"
               height="300"
               width="360"
             />
-            <h3>Taxi Service</h3>
-            <p>Marketing</p>
+            <h3 class="proposals">Taxi Service</h3>
+            <p class="description">Marketing</p>
           </li>
-          <li>
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/portfolio-3.png"
               alt="Screen Illustrations"
               height="300"
               width="360"
             />
-            <h3>Screen Illustrations</h3>
-            <p>Design</p>
+            <h3 class="proposals">Screen Illustrations</h3>
+            <p class="description">Design</p>
           </li>
-          <li>
+          <li class="portfolio-listem">
             <img
+              class="portfolio-img"
               src="./images/portfolio-4.png"
               alt="Girl"
               height="300"
               width="360"
             />
-            <h3>Online Courses</h3>
-            <p>Marketing</p>
+            <h3 class="proposals">Online Courses</h3>
+            <p class="description">Marketing</p>
           </li>
         </ul>
       </section>
     </main>
-    <footer id="footer">
-      <a href="./index.html">WebStudio</a>
-      <p>
+    <footer class="footer" id="footer">
+      <a class="footer-logo" href="./index.html"
+        ><span class="footer-accent">Web</span>Studio</a
+      >
+      <p class="footer-paragraph">
         Increase the flow of customers and sales for your business with digital
         marketing & growth solutions.
       </p>
